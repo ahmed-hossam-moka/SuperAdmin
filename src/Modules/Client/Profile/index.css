@@ -1,0 +1,171 @@
+
+.profile-container {
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0;
+    padding: 16px;
+  }
+  
+  .profile-card {
+    display: flex;
+    flex-wrap: wrap; 
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 900px;
+    overflow: hidden;
+  }
+  
+  .profile-left {
+    width: 33%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .brand {
+    color: #2563EB;
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  .profile-img {
+    border-radius: 16px;
+    object-fit: cover;
+    width: 250px;
+    height: 200px;
+    margin-top: 20px;
+  }
+  
+
+  .profile-right {
+    width: 67%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .user-name {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1F2937;
+  }
+  
+  .user-role {
+    color: #2563EB;
+    font-size: 18px;
+  }
+  
+  .user-location {
+    color: #9CA3AF;
+    font-size: 14px;
+  }
+  
+  .tabs-pro {
+    display: flex;
+    gap: 32px;
+    margin-bottom: 32px;
+    border-bottom: 2px solid #E5E7EB;
+  }
+  
+  .tab-pro {
+    font-size: 16px;
+    color: #6B7280;
+    padding-bottom: 8px;
+    border: none;
+    background: none;
+    cursor: pointer;
+  }
+  
+  .tab.active-pro {
+    color: #2563EB;
+    font-weight: bold;
+    border-bottom: 2px solid #2563EB;
+  }
+  
+  .contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    font-size: 16px;
+    color: #374151;
+  }
+  
+  .contact-details, .basic-info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .label {
+    margin-right:10px ;
+    font-weight: 500;
+    color: #6B7280;
+  }
+  
+  .info {
+    color: #2563EB;
+    text-decoration: none;
+  }
+  
+  @media (max-width: 768px) {
+    .profile-card {
+      flex-direction: column;
+      align-items: center;
+      max-width: 90%;
+    }
+  
+    .profile-left,
+    .profile-right {
+      width: 100%;
+      padding: 20px;
+      text-align: center;
+      /* margin: auto; */
+    }
+  
+    .tabs-pro {
+      justify-content: center;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .profile-img {
+      width: 120px;
+      height: 120px;
+    }
+  
+    .user-name {
+      font-size: 20px;
+    }
+  
+    .user-role {
+      font-size: 16px;
+    }
+  
+    .tabs-pro {
+      gap: 16px;
+      font-size: 14px;
+    }
+    .Address-div{
+      flex-direction: column;
+    }
+    .Email-div{
+      flex-direction: column;
+    }
+  }
+  .add-info-btn {
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    margin-left: 10px;
+    font-size: 16px;
+    vertical-align: middle;
+    cursor: pointer;
+}
